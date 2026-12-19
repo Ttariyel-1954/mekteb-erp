@@ -1,0 +1,12 @@
+# Gizli konfiqurasiya
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Ehtiyat nüsxələr
+backups/*
+!backups/.gitkeep
+*.log
