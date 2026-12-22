@@ -1,0 +1,36 @@
+/* Kiçik əlavə stillər. Bootstrap 5.3 əsas görünüşü verir. */
+body {
+  min-height: 100vh;
+}
+
+.card {
+  border: 0;
+}
+
+.table > :not(caption) > * > * {
+  padding-top: .65rem;
+  padding-bottom: .65rem;
+}
+
+.page-title {
+  letter-spacing: -.02em;
+}
+
+.badge {
+  font-weight: 500;
+}
+
+dl.row dt {
+  color: #6c757d;
+  font-weight: 500;
+}
+
+.navbar-brand {
+  letter-spacing: -.02em;
+}
+
+@media (max-width: 575.98px) {
+  .display-6 {
+    font-size: 1.75rem;
+  }
+}

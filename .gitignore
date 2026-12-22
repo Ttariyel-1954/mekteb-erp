@@ -10,3 +10,7 @@ __pycache__/
 backups/*
 !backups/.gitkeep
 *.log
+
+# macOS metadata və nano qalıqları
+._*
+*.save
