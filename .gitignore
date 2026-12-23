@@ -1,16 +1,23 @@
-# Gizli konfiqurasiya
+# Məxfi konfiqurasiya
 .env
 
 # Python
 .venv/
 __pycache__/
 *.pyc
+*.pyo
+.pytest_cache/
+
+# macOS və redaktor qalıqları
+.DS_Store
+._*
+*.swp
+*~
+*.save
+.Rhistory
 
 # Ehtiyat nüsxələr
 backups/*
 !backups/.gitkeep
 *.log
-
-# macOS metadata və nano qalıqları
-._*
-*.save
+*.bak
