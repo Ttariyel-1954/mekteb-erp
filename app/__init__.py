@@ -11,6 +11,7 @@ from .classes import classes_bp
 from .main import main_bp
 from .students import students_bp
 from .teachers import teachers_bp
+from .timetable import timetable_bp
 
 
 def get_csrf_token():
@@ -45,6 +46,7 @@ def create_app(test_config=None):
     app.register_blueprint(students_bp)
     app.register_blueprint(teachers_bp)
     app.register_blueprint(classes_bp)
+    app.register_blueprint(timetable_bp)
 
     @app.before_request
     def load_user():
